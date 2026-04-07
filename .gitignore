@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data files (regenerated automatically on first run)
+ipl_2026_predictor/data/historical_matches.csv
+ipl_2026_predictor/data/ipl_2026_fixtures.csv
+
+# OS
+.DS_Store
+Thumbs.db
